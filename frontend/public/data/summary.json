@@ -1,9 +1,9 @@
 {
-  "critical": 23,
-  "high": 66,
+  "critical": 28,
+  "high": 57,
   "ai_unread": 15,
-  "it_unread": 135,
-  "security_unread": 350,
+  "it_unread": 144,
+  "security_unread": 341,
   "total": 500,
-  "generated_at": "2026-12-16T10:00:12.539051+00:00"
+  "generated_at": "2026-12-16T19:48:51.721515+00:00"
 }
