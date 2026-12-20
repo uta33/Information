@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-19T22:38:00.846435+00:00",
+  "generated_at": "2026-12-20T01:31:08.844888+00:00",
   "items": [
+    {
+      "id": "b366147de40fb28a",
+      "content_hash": "b366147de40fb28af4842363996f1a0415dea878b9931324c439067c25b3efa3",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://mrbruh.com/zoom/#exploitation",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50971585\">Comments</a>",
+      "url": "https://mrbruh.com/zoom/#exploitation",
+      "category": "it",
+      "severity": "critical",
+      "cvss_score": null,
+      "published_at": "2026-12-19T23:40:53+00:00",
+      "created_at": "2026-12-20T01:31:08.844664+00:00"
+    },
+    {
+      "id": "3c2a6b9cd6e1eddb",
+      "content_hash": "3c2a6b9cd6e1eddb08e3da5c14cd8f65be8fd1f9e41109c39a1d16d1088f4972",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Don't pay Claude API rates",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50971112\">Comments</a>",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-19T22:47:07+00:00",
+      "created_at": "2026-12-20T01:31:08.844475+00:00"
+    },
+    {
+      "id": "5eadd0e37c452c28",
+      "content_hash": "5eadd0e37c452c28432c3b3ad8ab776c29c12f4d5b755a952a95036c99ba6ec5",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://sshu.sh/",
+      "title": "SSHush – a policy-aware SSH agent",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50970919\">Comments</a>",
+      "url": "https://sshu.sh/",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-19T22:27:57+00:00",
+      "created_at": "2026-12-20T01:31:08.844682+00:00"
+    },
     {
       "id": "9260e3d7a91cb1c1",
       "content_hash": "9260e3d7a91cb1c1450bdb841b21c2925e58beb59ec8328a3357e5f3c4f31033",
@@ -14,6 +56,20 @@
       "cvss_score": null,
       "published_at": "2026-12-19T21:26:42+00:00",
       "created_at": "2026-12-19T22:38:00.660228+00:00"
+    },
+    {
+      "id": "3d7efc56166ffd5a",
+      "content_hash": "3d7efc56166ffd5a674a2dd9e207c8e10ffa7218c2b1e254367e096d5a8081f4",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50969998\">Comments</a>",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-19T20:49:45+00:00",
+      "created_at": "2026-12-20T01:31:08.844622+00:00"
     },
     {
       "id": "d9f20b09583fc3a7",
@@ -98,6 +154,20 @@
       "cvss_score": null,
       "published_at": "2026-12-19T18:29:30+00:00",
       "created_at": "2026-12-19T19:24:23.734389+00:00"
+    },
+    {
+      "id": "161834d1c92a0477",
+      "content_hash": "161834d1c92a0477a1768015e8b0d01cd75d7a5c14f4ca462e43dae77f981e4c",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://news.ycombinator.com/item?id=50968353",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50968353\">Comments</a>",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-19T18:29:30+00:00",
+      "created_at": "2026-12-20T01:31:08.844495+00:00"
     },
     {
       "id": "a58437fdf98ba0e7",
@@ -6930,76 +7000,6 @@
       "cvss_score": 9.1,
       "published_at": "2026-12-17T20:18:05.457000",
       "created_at": "2026-12-18T20:52:27.075782+00:00"
-    },
-    {
-      "id": "52858b0d5872a677",
-      "content_hash": "52858b0d5872a677b23588c223228b3af12ce3efb123dd18d59f13b3f827761c",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-131888",
-      "title": "CVE-2026-131888 - An SQL injection vulnerability exists in Tenable Security Center versions prior ...",
-      "body": "An SQL injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in a vulnerability analysis filter. The injected SQL runs with elevated database privileges, so an authenticated, remote user with low privileges could read data belonging to other organizations and read files on the host, and could modify data.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131888",
-      "category": "security",
-      "severity": "critical",
-      "cvss_score": 9.9,
-      "published_at": "2026-12-17T20:18:05.300000",
-      "created_at": "2026-12-18T20:52:27.075771+00:00"
-    },
-    {
-      "id": "b07ff65e92f8ffa2",
-      "content_hash": "b07ff65e92f8ffa24608e17de403ad81e7654e2b67751f47032392a1d67d0e23",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-131887",
-      "title": "CVE-2026-131887 - Tenable Security Center versions prior to 6.10.0 contain a permission check bypa...",
-      "body": "Tenable Security Center versions prior to 6.10.0 contain a permission check bypass in role management. An authenticated user with the role manager privilege could grant their own role scanning rights that they were not authorized to hold.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131887",
-      "category": "security",
-      "severity": "low",
-      "cvss_score": 3.8,
-      "published_at": "2026-12-17T20:18:05.133000",
-      "created_at": "2026-12-18T20:52:27.075760+00:00"
-    },
-    {
-      "id": "49d26225680fc240",
-      "content_hash": "49d26225680fc24065a9a7e6498276341d03452fd859e5d3cb038b8ad3ab2111",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-131886",
-      "title": "CVE-2026-131886 - Tenable Security Center versions prior to 6.10.0 do not neutralize control chara...",
-      "body": "Tenable Security Center versions prior to 6.10.0 do not neutralize control characters in alert messages sent to syslog. An authenticated, remote user could inject crafted content into the syslog stream, which could be used to forge or obscure log entries.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131886",
-      "category": "security",
-      "severity": "medium",
-      "cvss_score": 5.0,
-      "published_at": "2026-12-17T20:18:04.967000",
-      "created_at": "2026-12-18T20:52:27.075753+00:00"
-    },
-    {
-      "id": "ecb9975bdcf7fc01",
-      "content_hash": "ecb9975bdcf7fc01412fdf97bb815fca35c4c30f450567bf240877abb8399a9a",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-131885",
-      "title": "CVE-2026-131885 - Tenable Security Center versions prior to 6.10.0 do not validate the owner value...",
-      "body": "Tenable Security Center versions prior to 6.10.0 do not validate the owner value when objects are created. An authenticated Security Manager restricted to certain groups could create objects in groups they are not permitted to manage.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131885",
-      "category": "security",
-      "severity": "low",
-      "cvss_score": 2.7,
-      "published_at": "2026-12-17T20:18:04.787000",
-      "created_at": "2026-12-18T20:52:27.075745+00:00"
-    },
-    {
-      "id": "30a3b50ec4299bbf",
-      "content_hash": "30a3b50ec4299bbf7498b0ec30f7f828eda4e9fef4e9195a50b5f1e369cc56ab",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-131884",
-      "title": "CVE-2026-131884 - An XML external entity (XXE) vulnerability exists in Tenable Security Center ver...",
-      "body": "An XML external entity (XXE) vulnerability exists in Tenable Security Center versions prior to 6.10.0 in the scan result import function. An authenticated, remote user could cause the server to read local files or make requests to internal systems.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131884",
-      "category": "security",
-      "severity": "medium",
-      "cvss_score": 5.4,
-      "published_at": "2026-12-17T20:18:04.580000",
-      "created_at": "2026-12-18T20:52:27.075737+00:00"
     }
   ]
 }
