@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-20T21:59:54.621742+00:00",
+  "generated_at": "2026-12-21T00:55:50.910718+00:00",
   "items": [
+    {
+      "id": "56ad4f28338aa51a",
+      "content_hash": "56ad4f28338aa51a4615f8a92ba9a2a098270900b800d27fd3938093b774ecda",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50982994\">Comments</a>",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-20T23:18:37+00:00",
+      "created_at": "2026-12-21T00:55:50.909939+00:00"
+    },
+    {
+      "id": "ed30665eb9e31c33",
+      "content_hash": "ed30665eb9e31c334dc283b85106c1b66a824fa5545df7494914070a587f8be4",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://arxiv.org/abs/2611.34923",
+      "title": "Mixture-of-Loops Transformer",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50982646\">Comments</a>",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-20T22:37:03+00:00",
+      "created_at": "2026-12-21T00:55:50.910090+00:00"
+    },
     {
       "id": "cbfa46b399d0803a",
       "content_hash": "cbfa46b399d0803ab5c0e7996f5479bd3437cd0f99c7fa7a31f24b258cb21a86",
@@ -756,6 +784,20 @@
       "cvss_score": null,
       "published_at": "2026-12-20T19:52:05+00:00",
       "created_at": "2026-12-20T21:59:54.621216+00:00"
+    },
+    {
+      "id": "2cf7e20395709ba7",
+      "content_hash": "2cf7e20395709ba73894141c7ee6e711c9542b0669f2b022906e33f0a788be41",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50980867\">Comments</a>",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-20T19:52:05+00:00",
+      "created_at": "2026-12-21T00:55:50.909904+00:00"
     },
     {
       "id": "0ed0c3d3e09459cb",
@@ -3754,6 +3796,20 @@
       "created_at": "2026-12-20T21:59:54.621229+00:00"
     },
     {
+      "id": "8962b71305bfc09c",
+      "content_hash": "8962b71305bfc09c21ca262d4ec2ed7533b4c04c31b56a853b8fa27c53645961",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50952125\">Comments</a>",
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-18T14:41:45+00:00",
+      "created_at": "2026-12-21T00:55:50.910233+00:00"
+    },
+    {
       "id": "e46013b06e8c5aa0",
       "content_hash": "e46013b06e8c5aa0f95c71e9d52b5b61a6b21c67c8031a256bfc091d2c3b6b0c",
       "source_name": "Hacker News (Best)",
@@ -4270,6 +4326,20 @@
       "cvss_score": null,
       "published_at": "2026-12-18T13:52:39+00:00",
       "created_at": "2026-12-19T22:38:00.845661+00:00"
+    },
+    {
+      "id": "a5f05ec143bf0f1e",
+      "content_hash": "a5f05ec143bf0f1e776fb9a9b77d9ba3ff35015a283078326a4b83ba6870013c",
+      "source_name": "Hacker News (Best)",
+      "external_id": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "body": "<a href=\"https://news.ycombinator.com/item?id=50951409\">Comments</a>",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "category": "it",
+      "severity": "info",
+      "cvss_score": null,
+      "published_at": "2026-12-18T13:48:10+00:00",
+      "created_at": "2026-12-21T00:55:50.910195+00:00"
     },
     {
       "id": "1c137bd83eabe015",
@@ -6930,76 +7000,6 @@
       "cvss_score": null,
       "published_at": "2026-12-18T01:32:25+00:00",
       "created_at": "2026-12-18T16:31:43.549015+00:00"
-    },
-    {
-      "id": "d752e3e343ff737f",
-      "content_hash": "d752e3e343ff737f678787a24a1ec9cd47361d8979f0f79a1a0bd4d622f7b0ce",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-140328",
-      "title": "CVE-2026-140328 - DPS Telecom NetGuardian 832A G5 contains an out-of-bounds write in DCP message p...",
-      "body": "DPS Telecom NetGuardian 832A G5 contains an out-of-bounds write in DCP message processing. An unauthenticated remote attacker could send crafted network data that writes beyond the intended buffer, potentially corrupting memory.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140328",
-      "category": "security",
-      "severity": "high",
-      "cvss_score": 8.2,
-      "published_at": "2026-12-18T01:17:46.547000",
-      "created_at": "2026-12-18T23:58:33.382416+00:00"
-    },
-    {
-      "id": "99bf5f9ebd946e0e",
-      "content_hash": "99bf5f9ebd946e0e9defdcf56acf8478aaa5faecb38a9f637f242b609e7036ec",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-134911",
-      "title": "CVE-2026-134911 - DPS Telecom NetGuardian 832A G5 associates web administrative authorization with...",
-      "body": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an authorized address, such as through a shared network address or proxy, could obtain administrative access.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134911",
-      "category": "security",
-      "severity": "critical",
-      "cvss_score": 9.8,
-      "published_at": "2026-12-18T01:17:46.360000",
-      "created_at": "2026-12-18T23:58:33.382410+00:00"
-    },
-    {
-      "id": "1e14344c4d3587c1",
-      "content_hash": "1e14344c4d3587c1124484de891822014817c0c1efe3d3dc55116754f9f647b3",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-134906",
-      "title": "CVE-2026-134906 - DPS Telecom NetGuardian 832A G5 uses non-unique default administrative and SNMP ...",
-      "body": "DPS Telecom NetGuardian 832A G5 uses non-unique default administrative and SNMP credentials, stores and displays the administrative password in plaintext, and performs password comparisons without preserving case distinctions. An attacker could use these weaknesses to recover credentials or obtain unauthorized access to affected services.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134906",
-      "category": "security",
-      "severity": "high",
-      "cvss_score": 7.5,
-      "published_at": "2026-12-18T01:17:46.187000",
-      "created_at": "2026-12-18T23:58:33.382403+00:00"
-    },
-    {
-      "id": "d297f7b85a6de7ce",
-      "content_hash": "d297f7b85a6de7cebefa7b1014bf03aef252cf33ecb4d80a9346229b7aa0845b",
-      "source_name": "CVE (NVD)",
-      "external_id": "CVE-2026-134590",
-      "title": "CVE-2026-134590 - DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH...",
-      "body": "DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing. An unauthenticated remote attacker could send crafted SSH traffic to corrupt stack memory, potentially causing a denial of service or altering program control flow.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134590",
-      "category": "security",
-      "severity": "medium",
-      "cvss_score": 6.8,
-      "published_at": "2026-12-18T01:17:45.967000",
-      "created_at": "2026-12-18T23:58:33.382396+00:00"
-    },
-    {
-      "id": "de4525102840f9c3",
-      "content_hash": "de4525102840f9c3f84e90efbcaa44deb30107c6ac3610b4ed75a6d0f787b47f",
-      "source_name": "TechCrunch",
-      "external_id": "https://techcrunch.com/?p=3200444",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "body": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "category": "it",
-      "severity": "info",
-      "cvss_score": null,
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "created_at": "2026-12-18T03:00:43.905284+00:00"
     }
   ]
 }
